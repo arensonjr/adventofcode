@@ -252,7 +252,7 @@ def day10_part2(lines):
     log.debug('Boards: %s', boards)
 
     total_moves = 0
-    maxsize_moves = 0
+    # maxsize_moves = 0
     for joltages, buttons in boards:
         result = scipy.optimize.milp(
                 # Minimize the total number of button presses (equal weights)
